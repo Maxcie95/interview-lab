@@ -1,5 +1,5 @@
-/* Interview Lab V1.3 - network first for HTML, cached offline fallback. */
-const CACHE='interview-lab-v13';
+/* Interview Lab V1.4 - network first for HTML, cached offline fallback. */
+const CACHE='interview-lab-v14';
 const ASSETS=['./','./index.html','./manifest.json','./icon.png','./icon512.png','./version.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
 self.addEventListener('message',event=>{if(event.data&&event.data.type==='SKIP_WAITING')self.skipWaiting();});
